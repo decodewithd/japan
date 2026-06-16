@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!-- <!DOCTYPE html> 
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -328,6 +328,478 @@ footer{text-align:center;color:var(--soft);font-size:12px;padding:30px;letter-sp
 <label><input type="checkbox"><span>Conbini (7-Eleven/Lawson) = breakfast, ATMs, sanity. Onigiri: check fillings.</span></label>
 <label><input type="checkbox"><span>Free-cancel everything; pay-at-property. Timed tickets are the only non-refundables — buy those last-responsibly.</span></label>
 <label><input type="checkbox"><span>Tired mid-trip? The pressure valves, in drop order: Day 13 Ine trip → Day 2 sumo → dawn Fushimi (go 7:30 instead). All cancellable. YOLO ≠ collapse.</span></label>
+</div>
+
+
+<h2 id="additional">Optional/Additional</h2>
+<div class="day rv">
+  <div class="dh">
+    <div class="d">Bonus</div>
+    <div class="loc">Offbeat Spots & Alternatives</div>
+  </div>
+  <div class="table-container">
+    <table class="spots-table">
+      <thead>
+        <tr>
+          <th>Spot Name</th>
+          <th>Location</th>
+          <th>Description</th>
+          <th>Booking & Access</th>
+          <th>Distance / Transit</th>
+          <th>Timing / Hours</th>
+          <th>Video Link</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><b>Todoroki Valley</b></td>
+          <td>Tokyo</td>
+          <td>Tokyo's only natural ravine, offering a quiet green escape.</td>
+          <td>Reopened March 2026. Free to visit, no booking required, visit during daylight.</td>
+          <td>~35-45m transit from Tokyo Stn</td>
+          <td>24/7 (Daytime recommended)</td>
+          <td><a href="https://www.youtube.com/shorts/X_mvo9V6VJk" target="_blank" class="yt-link">Watch Video</a></td>
+        </tr>
+        <tr>
+          <td><b>Yanesen</b></td>
+          <td>Tokyo</td>
+          <td>Retro neighborhood that survived WWII, famous for street food.</td>
+          <td>Free walking area. Try Menchi-katsu, 3-4 hours needed.</td>
+          <td>~12m transit from Tokyo Stn</td>
+          <td>Free walking area (Shops ~10:30-18:00)</td>
+          <td><a href="https://www.youtube.com/shorts/XZkbSunOtAA" target="_blank" class="yt-link">Watch Video</a></td>
+        </tr>
+        <tr>
+          <td><b>Sayanoyudokoro</b></td>
+          <td>Tokyo</td>
+          <td>Authentic neighborhood hot spring with traditional gardens.</td>
+          <td>¥970-¥1,300. Private bath "AKARI" ¥2,100/hr. Large tattoos banned. Small tattoos allowed ONLY if fully covered by two facility stickers.</td>
+          <td>~40m transit from Tokyo Stn</td>
+          <td>9:00 AM – 12:00 AM</td>
+          <td><a href="https://www.youtube.com/shorts/k4PjDTS3Dd0" target="_blank" class="yt-link">Watch Video</a></td>
+        </tr>
+        <tr>
+          <td><b>Enko-ji Temple</b></td>
+          <td>Kyoto</td>
+          <td>Stunning dragon rock garden and framed autumn foliage.</td>
+          <td>¥1,500 during peak autumn. Advance online reservation strictly required via official website.</td>
+          <td>~45-55m transit from Kyoto Stn</td>
+          <td>8:00 AM – 5:00 PM</td>
+          <td><a href="https://www.youtube.com/shorts/jOAzs1IYaYk" target="_blank" class="yt-link">Watch Video</a></td>
+        </tr>
+        <tr>
+          <td><b>Eizan Railway & Kifune Shrine</b></td>
+          <td>Kyoto</td>
+          <td>Train rides through a lit-up maple tunnel to a lantern-lined shrine.</td>
+          <td>Train fare applies. Autumn light-up runs from sunset to 8:30 PM (Shrine) and 9:00 PM (Tunnel).</td>
+          <td>~60m transit from Kyoto Stn</td>
+          <td>Light-up: Sunset to 9:00 PM</td>
+          <td><a href="https://www.youtube.com/shorts/Zkm8orAmb64" target="_blank" class="yt-link">Watch Video</a></td>
+        </tr>
+        <tr>
+          <td><b>Nakazakicho</b></td>
+          <td>Osaka</td>
+          <td>Retro neighborhood with wooden longhouses, cafes, and vintage shops.</td>
+          <td>Free walking area, 10-15 minute walk from Umeda Station.</td>
+          <td>10-15m walk from Osaka Stn</td>
+          <td>Free walking area (Cafes open late AM)</td>
+          <td><a href="https://www.youtube.com/shorts/3CunajY9n7o" target="_blank" class="yt-link">Watch Video</a></td>
+        </tr>
+        <tr>
+          <td><b>Taihoan Tea House</b></td>
+          <td>Uji</td>
+          <td>Municipal tea house offering highly authentic tea ceremonies.</td>
+          <td>¥1,500 - ¥4,000. Book 3 days in advance for complex ceremonies via Uji Tourism.</td>
+          <td>~35-40m transit/walk from Kyoto Stn</td>
+          <td>10:00 AM – 4:00 PM</td>
+          <td><a href="https://www.youtube.com/shorts/8f5h6KkWTQ8" target="_blank" class="yt-link">Watch Video</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<footer>いってらっしゃい ✦ BUILT FOR TWO · NOV 2026 · ONCE IN A LIFETIME, DONE RIGHT</footer>
+</div>
+
+<script>
+addEventListener('scroll',()=>{const h=document.documentElement;
+document.getElementById('bar').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.08});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+document.querySelectorAll('.cl').forEach(cl=>{const k='jp_'+cl.dataset.store;
+const saved=JSON.parse(localStorage.getItem(k)||'[]');
+cl.querySelectorAll('input').forEach((c,i)=>{c.checked=saved[i]||false;
+c.onchange=()=>localStorage.setItem(k,JSON.stringify([...cl.querySelectorAll('input')].map(x=>x.checked)));});});
+const secs=[...document.querySelectorAll('h2[id]')],links=[...document.querySelectorAll('nav a')];
+const io2=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('on',l.hash==='#'+e.target.id));}}),{rootMargin:'-20% 0px -70% 0px'});
+secs.forEach(s=>io2.observe(s));
+</script>
+</body>
+
+</html>
+
+
+-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JAPAN · 14–29 NOV 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Serif+JP:wght@600&display=swap" rel="stylesheet">
+<div class="warn">⚠ <b>Times are anchors, not a schedule.</b> Only red-badge bookings are fixed — everything else is a loose block; shuffle freely. Rule of thumb: max 2 fixed things per day, and if you're running late, drop the next non-badge item, not your sanity. Recheck all train times on Google Maps the night before — Nov 2026 timetables aren't out yet.</div>
+
+
+<style>
+:root{--indigo:#141a3d;--indigo2:#1f2a6e;--red:#e63946;--paper:#f7f7fb;--ink:#1b1f3a;--soft:#6e7391;--line:#e6e7f0;--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,sans-serif;background:var(--paper);color:var(--ink);font-size:15px;line-height:1.5}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--red);width:0;z-index:99;transition:width .1s}
+nav{position:sticky;top:0;z-index:90;background:rgba(20,26,61,.92);backdrop-filter:blur(10px);display:flex;gap:4px;overflow-x:auto;padding:10px 12px}
+nav a{color:#cfd4f2;text-decoration:none;font-size:12.5px;font-weight:600;padding:7px 14px;border-radius:99px;white-space:nowrap;transition:.25s}
+nav a:hover,nav a.on{background:var(--red);color:#fff}
+.hero{min-height:62vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;padding:70px 20px;position:relative;overflow:hidden;
+background:linear-gradient(130deg,#0d1230,#1f2a6e 45%,#3a1d50 80%,#0d1230);background-size:300% 300%;animation:flow 14s ease infinite}
+@keyframes flow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.hero .jp{font-family:'Noto Serif JP';font-size:15px;letter-spacing:.7em;color:#ff8e96;animation:up .9s .1s both}
+.hero h1{font-size:clamp(38px,9vw,72px);font-weight:800;letter-spacing:-.02em;margin:10px 0;animation:up .9s .25s both}
+.hero p{color:#aab1e0;font-weight:600;letter-spacing:.15em;font-size:13px;animation:up .9s .4s both}
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:26px;animation:up .9s .55s both}
+.chips span{border:1px solid rgba(255,255,255,.25);border-radius:99px;padding:7px 16px;font-size:12.5px;font-weight:600;background:rgba(255,255,255,.06)}
+.chips b{color:#ff8e96}
+@keyframes up{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.route{display:flex;overflow-x:auto;padding:18px 16px;background:var(--indigo);align-items:center}
+.route div{color:#fff;font-weight:700;font-size:13px;white-space:nowrap;padding:6px 12px;background:var(--indigo2);border-radius:8px}
+.route i{color:var(--red);font-style:normal;padding:0 8px;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.35}}
+.wrap{max-width:780px;margin:0 auto;padding:8px 16px 80px}
+h2{font-size:13px;letter-spacing:.3em;color:var(--red);margin:54px 0 18px;display:flex;align-items:center;gap:12px;font-weight:800}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+.day{background:var(--card);border:1px solid var(--line);border-radius:18px;margin-bottom:16px;overflow:hidden;box-shadow:0 2px 14px rgba(20,26,61,.05);transition:.3s}
+.day:hover{box-shadow:0 10px 28px rgba(20,26,61,.1);transform:translateY(-2px)}
+.dh{display:flex;align-items:center;gap:14px;padding:15px 18px;background:linear-gradient(90deg,var(--indigo),var(--indigo2));color:#fff}
+.dn{font-size:26px;font-weight:800;color:#ff8e96;min-width:44px}
+.dh b{font-size:15px;display:block}.dh small{color:#aab1e0;font-weight:600;letter-spacing:.08em;font-size:11px}
+.dh .city{margin-left:auto;font-family:'Noto Serif JP';font-size:13px;color:#ff8e96;white-space:nowrap}
+.row{display:flex;gap:12px;padding:11px 18px;border-top:1px solid var(--line)}
+.t{flex:0 0 52px;font-weight:800;font-size:12.5px;color:var(--indigo2);padding-top:1px}
+/* .row>div:last-child{flex:1} replaced */
+.row .a{font-weight:600}
+.m{font-size:12.5px;color:var(--soft);margin-top:2px}
+.bk{display:inline-block;background:var(--red);color:#fff;font-size:10px;font-weight:800;letter-spacing:.06em;border-radius:5px;padding:2px 7px;margin-left:6px;vertical-align:1px}
+.opt{display:inline-block;border:1.5px solid var(--indigo2);color:var(--indigo2);font-size:10px;font-weight:800;border-radius:5px;padding:1px 7px;margin-left:6px;vertical-align:1px}
+.lg{padding:11px 18px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--soft);background:#fafafe}
+.lg b{color:var(--indigo2)}
+.veg{color:#1f7a4d}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;font-size:13.5px;box-shadow:0 2px 14px rgba(20,26,61,.05)}
+th{background:var(--indigo);color:#fff;text-align:left;padding:11px 13px;font-size:11.5px;letter-spacing:.08em}
+td{padding:10px 13px;border-top:1px solid var(--line)}
+tr.tt td{background:#141a3d;color:#fff;font-weight:800}
+tr.tt td b{color:#ff8e96}
+.tl{position:relative;padding-left:26px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--red),var(--indigo2))}
+.tl .it{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:13px 16px;margin-bottom:12px}
+.tl .it::before{content:"";position:absolute;left:-23px;top:18px;width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px #f7d2d5}
+.tl b.mo{color:var(--red);font-size:11.5px;letter-spacing:.15em}
+.tl p{font-size:13.5px;margin-top:3px}
+.cl label{display:flex;gap:11px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;margin-bottom:8px;cursor:pointer;font-size:13.5px;transition:.2s}
+.cl label:active{transform:scale(.985)}
+.cl input{width:18px;height:18px;accent-color:var(--red);margin-top:1px;flex:none}
+.cl input:checked+span{text-decoration:line-through;color:var(--soft)}
+.hint{font-size:12.5px;color:var(--soft);margin:10px 2px}
+.warn{background:#fff6f6;border:1px solid #f3c2c6;border-radius:12px;padding:12px 16px;font-size:13px;margin-bottom:16px}
+.moment{background:linear-gradient(135deg,#fff,#fff6f6);border:1.5px dashed var(--red);border-radius:16px;padding:16px 18px;font-size:13.5px}
+footer{text-align:center;color:var(--soft);font-size:12px;padding:30px;letter-spacing:.12em}
+.table-container { width:100%; overflow-x:auto; margin:16px 0; border-radius:12px; border:1px solid rgba(20,26,61,.08); background:#fff; }
+.spots-table { width:100%; min-width:800px; border-collapse:collapse; text-align:left; font-size:13px; line-height:1.4; }
+.spots-table th, .spots-table td { padding:12px 16px; border-bottom:1px solid rgba(20,26,61,.06); vertical-align:top; }
+.spots-table th { background:rgba(20,26,61,.03); font-weight:600; color:#141a3d; white-space:nowrap; }
+.spots-table tbody tr:last-child td { border-bottom:none; }
+.spots-table tbody tr:hover { background:rgba(20,26,61,.01); }
+.yt-link { display:inline-block; padding:4px 10px; background:#ff0000; color:#fff; border-radius:16px; text-decoration:none; font-weight:600; font-size:11px; letter-spacing:-0.2px; transition:opacity 0.2s; white-space:nowrap; }
+.yt-link:hover { opacity:0.8; }
+
+.row>div:nth-child(2){flex:1}
+.row>div:last-child{flex:unset}
+.meta-widget{display:flex;flex-direction:column;gap:6px;align-items:flex-end;font-size:10.5px;color:var(--soft);background:rgba(20,26,61,.03);padding:8px 12px;border-radius:8px;border:1px solid var(--line);min-width:max-content;margin-left:auto}
+.meta-widget span{display:flex;align-items:center;gap:5px}
+</style>
+</head>
+<body>
+<div id="bar"></div>
+<nav id="nav">
+  <a href="#days">Itinerary</a><a href="#crowds">Crowds</a><a href="#stay">Hotels</a><a href="#budget">Budget</a>
+  <a href="#book">Bookings</a><a href="#links">Links</a><a href="#visa">Visa</a><a href="#pack">Packing</a><a href="#tips">Tips</a>
+</nav>
+
+<div class="hero">
+  <div class="jp">日本旅行</div>
+  <h1>JAPAN</h1>
+  <p>SAT 14 NOV → SUN 29 NOV 2026 · PEAK AUTUMN · YOLO EDITION</p>
+  <div class="chips">
+    <span><b>16</b> days door-to-door</span><span><b>10</b> leave days, 0 wasted</span>
+    <span><b>6</b> bases</span><span><b>≈₹2.3L</b> per person</span><span><b>0</b> JR Pass needed</span>
+  </div>
+</div>
+<div class="route">
+  <div>DEL</div><i>→</i><div>Tokyo ×4</div><i>→</i><div>Fuji ×2</div><i>→</i><div>Tokyo ×1</div><i>→</i><div>Izu ×1</div><i>→</i>
+  <div>Nagoya ×2</div><i>→</i><div>Hida</div><i>→</i><div>Kyoto ×3</div><i>→</i><div>Osaka ×2</div><i>→</i><div>DEL</div>
+</div>
+
+<div class="wrap">
+<h2 id="days">Day by day</h2>
+<div class="warn">⚠ <b>All clock times are typical patterns, not live timetables.</b> Nov 2026 schedules aren't out yet — recheck every fixed-time leg on Google Maps the night before. Prices in ¥/₹ are estimates pending your Gemini verification run.</div>
+
+<div class="day rv"><div class="dh"><span class="dn">00</span><div><b>Sat 14 Nov — Fly out</b><small>DELHI → TOKYO</small></div><span class="city">出発</span></div>
+  <div class="row"><span class="t">~20:00</span><div><span class="a">DEL → HND/NRT overnight (~7h45 direct)</span><div class="m">Aim Haneda — 30 min from city vs Narita's 80. Eat, sleep, hydrate.</div></div></div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">01</span><div><b>Sun 15 Nov — Land softly</b><small>TOKYO · base: Dormy Inn</small></div><span class="city">東京</span></div>
+  <div class="row"><span class="t">07:30</span><div><span class="a">Land · immigration · Welcome Suica</span><div class="m">🚆 Haneda → city: Keikyu/Monorail ~30 min, ¥500. Pre-fill Visit Japan Web QR before flying.</div></div></div>
+  <div class="row"><span class="t">10:00</span><div><span class="a">Drop bags at Dormy Inn (check-in 15:00, bag-drop fine)</span></div></div>
+  <div class="row"><span class="t">12:00</span><div><span class="a">Asakusa: Sensō-ji, Nakamise lane, Sumida river</span><div class="m">Flat, easy, jetlag-proof. <span class="veg">Veg lunch: Sometaro okonomiyaki or CoCo Ichiban veg curry.</span></div></div><div class="meta-widget"><span>📍 20-30m from Tokyo Stn</span><span>⏱️ 6:00 - 17:00</span><span>⏳ 1-1.5h</span></div></div>
+  <div class="row"><span class="t">17:30</span><div><span class="a">Check-in → Dormy onsen soak → free 21:30 night-ramen (ask veg)</span><div class="m">Sleep by 22:00. Tomorrow is dense.</div></div></div>
+  <div class="lg"><b>Logistics:</b> charge Suica with ¥3,000. No day passes needed today.</div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">02</span><div><b>Mon 16 Nov — teamLab + Sumo show</b><small>TOKYO</small></div><span class="city">相撲</span></div>
+  <div class="row"><span class="t">09:00</span><div><span class="a">teamLab Planets, Toyosu — FIRST entry slot<span class="bk">TIMED ¥3,800–4,200 · BOOK 09:00 OPEN</span></span><div class="m">Book the very first 09:00 slot — the water + flower rooms are near-empty for the first ~30 min, then it fills fast. Barefoot, water to knees, wear rollable pants. 2.5–3h. ⚠ Planets is set to close end-2026 — this is one of the last windows.</div></div><div class="meta-widget"><span>📍 30-40m from Tokyo Stn</span><span>⏱️ arrive 08:45 · 09:00 open</span><span>⏳ ~2.5h</span></div></div>
+  <div class="row"><span class="t">12:30</span><div><span class="a">Veg lunch → free afternoon (Ginza / Tokyo Stn shopping, easy pace)</span><div class="m veg">T's TanTan, Tokyo Stn (fully vegan ramen, Keiyo St. gate). Protect your legs — keep the afternoon loose.</div></div></div>
+  <div class="row"><span class="t">18:00</span><div><span class="a">Sumo Restaurant — live sumo show + ring interaction + veg chanko dinner<span class="bk">RESERVE · ~¥12–18k pp</span></span><div class="m">Ex-wrestlers perform real demo bouts in an indoor ring, explain the rituals, then pull guests in for push-matches + photos. <span class="veg">Order the veg/vegetable-broth chanko — confirm "niku/sakana/dashi nashi" when booking.</span> Indoor = weatherproof. (Try Yokozuna / Asakusa or Ryogoku sumo-restaurant experiences — the kind around Ochiyaizumibeya.)</div></div><div class="meta-widget"><span>📍 Asakusa / Ryogoku area</span><span>⏱️ dinner show ~18:00</span><span>⏳ 1.5-2h</span></div></div>
+  <div class="lg"><b>Transit day-cost:</b> ~¥1,200 pp on Suica. No pass.</div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">03</span><div><b>Tue 17 Nov — West Tokyo classics</b><small>TOKYO</small></div><span class="city">渋谷</span></div>
+  <div class="row"><span class="t">08:30</span><div><span class="a">Meiji Jingū forest shrine (quiet before 10)</span></div><div class="meta-widget"><span>📍 ~5m from Shinjuku Stn</span><span>⏱️ Sunrise - Sunset</span><span>⏳ 1-2h</span></div></div>
+  <div class="row"><span class="t">10:30</span><div><span class="a">Harajuku Takeshita St → Omotesando</span><div class="m veg">Veg: Brown Rice Canteen, Omotesando.</div></div><div class="meta-widget"><span>📍 ~5m from Shinjuku Stn</span><span>⏱️ ~11:00 - 20:00</span><span>⏳ 1-2h</span></div></div>
+  <div class="row"><span class="t">13:30</span><div><span class="a">Gotokuji lucky-cat temple</span><div class="m">🚆 Odakyu line from Shinjuku → Gotokuji, ~20 min. 1h is plenty.</div></div><div class="meta-widget"><span>📍 15-20m from Shinjuku Stn</span><span>⏱️ 6:00 - 17:00</span><span>⏳ 45-60m</span></div></div>
+  <div class="row"><span class="t">15:45</span><div><span class="a">Suga Shrine "Your Name" stairs, Yotsuya</span><div class="m">10-min photo stop on the way back via Shinjuku.</div></div><div class="meta-widget"><span>📍 15-20m from Shinjuku Stn</span><span>⏱️ 24/7</span><span>⏳ 30-60m</span></div></div>
+  <div class="row"><span class="t">16:30</span><div><span class="a">Shibuya Sky sunset slot<span class="bk">TIMED ¥2,500</span></span><div class="m">Sunset ~16:32 late Nov — book the 15:40–16:00 entry. Fuji visible on clear days.</div></div><div class="meta-widget"><span>📍 ~5m from Shinjuku Stn</span><span>⏱️ 10:00 - 22:30</span><span>⏳ 1-2h</span></div></div>
+  <div class="row"><span class="t">19:00</span><div><span class="a">Shibuya Crossing at night → Center-gai → Mega Don Quijote browse</span></div></div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">04</span><div><b>Wed 18 Nov — 🎂 To Fuji, slowly (Birthday)</b><small>TOKYO → KAWAGUCHIKO · overnight</small></div><span class="city">富士</span></div>
+  <div class="row"><span class="t">08:30</span><div><span class="a">Highway bus Shinjuku BT → Kawaguchiko<span class="bk">RESERVE ¥2,200 pp</span></span><div class="m">~1h45, one seat, no transfers — cheapest + easiest way to Fuji. Backpacks only; big bags stay at Dormy Inn (free hold, back Day 6).</div></div></div>
+  <div class="row"><span class="t">11:00</span><div><span class="a">Oishi Park lakeside — the close, reflective, snow-capped Fuji over Lake Kawaguchi</span><div class="m">Nov = best Fuji visibility of the year. No rush today — sit, breathe, this is the birthday view. <span class="veg">Lakeside cafes for a slow lunch.</span></div></div><div class="meta-widget"><span>📍 15m from Kawaguchiko Stn</span><span>⏱️ daylight</span><span>⏳ unhurried</span></div></div>
+  <div class="row"><span class="t">14:30</span><div><span class="a">Optional self-guided photo stop: Fujiyoshida — Honcho St / Hikawa clock-shop view + Chureito Pagoda<span class="opt">OPTIONAL</span></span><div class="m">Skip the ¥10k Klook photo-bus — these are 10-15 min from Kawaguchiko on the Fujikyu line, do them on your own clock. Chureito = the pagoda + Fuji poster shot (398 steps). Take it slow or save for tomorrow.</div></div><div class="meta-widget"><span>📍 10-25m from Kawaguchiko Stn</span><span>⏱️ 24/7</span><span>⏳ your pace</span></div></div>
+  <div class="row"><span class="t">16:30</span><div><span class="a">Check in glamping dome facing Fuji — PICA Fujiyama / Dot Glamping 🎂<span class="bk">VEG BBQ / BIRTHDAY DINNER</span></span><div class="m">Heated dome, deck dinner, stars over Fuji — you sleep facing the mountain. Tell them it's a birthday. ~¥9–13k pp.</div></div></div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">05</span><div><b>Thu 19 Nov — Fuji, all day, no rush</b><small>KAWAGUCHIKO · 2nd night</small></div><span class="city">朝</span></div>
+  <div class="row"><span class="t">06:20</span><div><span class="a">Sunrise Fuji from camp (it glows pink — be outside)</span><div class="m">Two mornings here = two shots at a clear mountain. If yesterday was hazy, this is your insurance.</div></div></div>
+  <div class="row"><span class="t">09:30</span><div><span class="a">Mt Fuji Panoramic Ropeway (¥1,000) + lake-shore walk / cycle</span><div class="m">Slow morning. Whatever you skipped yesterday (Chureito at dawn = near-empty), do it now.</div></div><div class="meta-widget"><span>📍 15m from Kawaguchiko Stn</span><span>⏱️ 8:30 - 17:00</span><span>⏳ unhurried</span></div></div>
+  <div class="row"><span class="t">11:30</span><div><span class="a">Momiji Corridor maple tunnel, north shore (free, peak foliage now)</span></div><div class="meta-widget"><span>📍 ~20m from Kawaguchiko Stn</span><span>⏱️ 24/7</span><span>⏳ ~1h</span></div></div>
+  <div class="row"><span class="t">13:00</span><div><span class="a">Lazy lakeside afternoon → onsen-view soak → 2nd night at the dome</span><div class="m">This is your recovery day. Read, soak, watch the light change on Fuji. No agenda.</div></div></div>
+  <div class="lg"><b>Note:</b> Fuji 5th Station (~2,300m, closest you can stand to Fuji) usually closes mid-Nov for winter — check road status; do it only if open & clear.</div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">06</span><div><b>Fri 20 Nov — Fuji → Tokyo</b><small>TOKYO</small></div><span class="city">東京</span></div>
+  <div class="row"><span class="t">07:00</span><div><span class="a">Final Fuji sunrise + slow breakfast at the dome</span></div></div>
+  <div class="row"><span class="t">10:30</span><div><span class="a">Bus back → Shinjuku ~12:30</span></div></div>
+  <div class="row"><span class="t">14:00</span><div><span class="a">Tokyo free / shop afternoon: Shinjuku Gyoen foliage, Ginza, or shopping — anything missed</span><div class="m">Loose by design. Buy souvenirs now into your foldable spare bag.</div></div><div class="meta-widget"><span>📍 ~10m walk from Shinjuku Stn</span><span>⏱️ flexible</span><span>⏳ your pace</span></div></div>
+  <div class="row"><span class="t">19:00</span><div><span class="a">Omoide Yokochō lantern alleys + Kabukichō neon walk (farewell Tokyo)</span></div></div>
+  <div class="lg"><b>Tonight:</b> repack. Tomorrow you leave Tokyo for good — everything comes with you.</div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">07</span><div><b>Sat 21 Nov — Saphir + ryokan ✦</b><small>IZU · splurge night</small></div><span class="city">伊豆</span></div>
+  <div class="row"><span class="t">11:00</span><div><span class="a">Saphir Odoriko, Tokyo Stn → Izu-Kōgen<span class="bk">EKI-NET, 1 MO OUT, ¥6,500–8,500</span></span><div class="m">~2h of all-glass green-car coastline. Sit right side for the sea.</div></div></div>
+  <div class="row"><span class="t">13:30</span><div><span class="a">Bags in station locker → bus to Jogasaki Coast cliff walk</span><div class="m">Lava cliffs + Kadowaki suspension bridge + lighthouse loop, ~90 min.</div></div><div class="meta-widget"><span>📍 10m from Izu-Kōgen Stn</span><span>⏱️ 24/7</span><span>⏳ 1-1.5h</span></div></div>
+  <div class="row"><span class="t">15:45</span><div><span class="a">Mt Omuro chairlift (¥1,000) — crater-rim walk at golden hour ✦</span><div class="m">360°: ocean, islands, Fuji. Last lift ~16:15 in Nov — keep time.</div></div><div class="meta-widget"><span>📍 ~20m from Izu-Kōgen Stn</span><span>⏱️ 9:00 - 16:15</span><span>⏳ 30-60m</span></div></div>
+  <div class="row"><span class="t">17:30</span><div><span class="a">Ryokan check-in: open-air onsen → veg kaiseki dinner ✦<span class="bk">VEG REQ. AT BOOKING</span></span><div class="m">The splurge night. Yukata on, phone down. ~¥30–38k for two.</div></div></div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">08</span><div><b>Sun 22 Nov — Atami beach + fireworks 🎆</b><small>IZU → NAGOYA</small></div><span class="city">温泉</span></div>
+  <div class="row"><span class="t">08:30</span><div><span class="a">Ryokan breakfast + final open-air soak — slow start</span></div></div>
+  <div class="row"><span class="t">11:00</span><div><span class="a">Optional: Izu Shaboten Zoo capybara open-air onsen (¥2,700)<span class="opt">OPTIONAL</span></span><div class="m">Charming but a time-sink — skip it if you'd rather a relaxed beach day. Yuzu-bath season starts late Nov; verify on izushaboten.com.</div></div><div class="meta-widget"><span>📍 ~20m from Izu-Kōgen Stn</span><span>⏱️ 9:00 - 16:00</span><span>⏳ optional</span></div></div>
+  <div class="row"><span class="t">13:30</span><div><span class="a">🚆 Izu-Kōgen → Atami local (~45 min, ¥750)</span></div></div>
+  <div class="row"><span class="t">15:00</span><div><span class="a">Atami Sun Beach 🏖 — sea air, sand, free street foot-onsen near the station</span><div class="m">Your one beach of the trip. Relaxed: walk the bay, soak your feet, watch the light fade over the water before the show.</div></div><div class="meta-widget"><span>📍 15-20m walk from Atami Stn</span><span>⏱️ 24/7</span><span>⏳ 2-3h</span></div></div>
+  <div class="row"><span class="t">~18:30</span><div><span class="a">Atami Sea Fireworks over the bay — ~20-min show 🎆<span class="bk">MUST: DATE-LOCK BEFORE BOOKING FLIGHTS</span></span><div class="m">⚠ Atami runs fireworks on specific autumn/winter dates only. Since you're flexible on dates, check <b>ataminews.gr.jp</b> for 2026 and ANCHOR your Izu/Atami night (Day 7–8) onto a confirmed fireworks evening — this turns "maybe" into "guaranteed."</div></div></div>
+  <div class="row"><span class="t">~21:00</span><div><span class="a">🚄 Kodama Atami → Nagoya (~2h, ¥7,400, Smart-EX) → check in near Nagoya Stn</span><div class="m veg">Arrive ~23:00, Day 9 starts at 9 — fine. Veg: Loving Hut Nagoya or station veg curry.</div></div></div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">09</span><div><b>Mon 23 Nov — Ghibli Park</b><small>NAGOYA · holiday in Japan!</small></div><span class="city">ジブリ</span></div>
+  <div class="row"><span class="t">09:00</span><div><span class="a">🚆 Higashiyama line → Linimo → Ai·Chikyūhaku Park (~50 min)</span></div></div>
+  <div class="row"><span class="t">10:00</span><div><span class="a">Ghibli Park: Grand Warehouse → Valley of Witches → Mononoke Village<span class="bk">DATED, SELLS OUT — RELEASE ~2 MO PRIOR</span></span><div class="m">⚠ Nov 23 is a Japanese public holiday. Buy the second sales open, or swap with Day 10. ¥3,500–7,300 pp by ticket type.</div></div><div class="meta-widget"><span>📍 45-50m from Nagoya Stn</span><span>⏱️ 9:00 - 17:00</span><span>⏳ Full Day</span></div></div>
+  <div class="row"><span class="t">18:30</span><div><span class="a">Osu shopping arcade + dinner, early night</span></div><div class="meta-widget"><span>📍 10-15m from Nagoya Stn</span><span>⏱️ ~11:00 - 19:00</span><span>⏳ 1-3h</span></div></div>
+  <div class="lg"><b>Tonight:</b> hand big bags to hotel desk for Yamato forwarding → Kyoto hotel (~¥2,000/bag). Tomorrow is daypacks only.</div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">10</span><div><b>Tue 24 Nov — Takayama + Shirakawa-gō</b><small>KLOOK DAY TOUR → KYOTO</small></div><span class="city">白川郷</span></div>
+  <div class="row"><span class="t">07:50</span><div><span class="a">Klook day tour: Nagoya → Takayama old town → Shirakawa-gō → Nagoya<span class="bk">KLOOK ~¥9–13k pp</span></span><div class="m">One bus, zero transfers. UNESCO gasshō village + Sanmachi lanes both covered — pick a tour with Shiroyama viewpoint time. Possible first snow.</div></div><div class="meta-widget"><span>📍 Day Tour from Nagoya Stn</span><span>⏱️ Full Day Tour</span><span>⏳ ~10h total</span></div></div>
+  <div class="row"><span class="t">18:30</span><div><span class="a">Tour drops at Nagoya Stn → 🚄 Shinkansen → Kyoto (36 min, ¥5,910)</span><div class="m">In Kyoto by ~20:00. Bags already waiting at the hotel.</div></div></div>
+  <div class="lg"><b>Recheck pickup time on your Klook voucher + train times on Google Maps the night before.</b></div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">11</span><div><b>Wed 25 Nov — Kyoto in kimono</b><small>KYOTO · peak foliage</small></div><span class="city">京都</span></div>
+  <div class="row"><span class="t">06:30</span><div><span class="a">Fushimi Inari at dawn — full summit loop (~2h)</span><div class="m">The only way to have the gates near-empty. 🚆 JR Nara line, 5 min from Kyoto Stn.</div></div><div class="meta-widget"><span>📍 ~5m from Kyoto Stn</span><span>⏱️ 24/7</span><span>⏳ 2-3h</span></div></div>
+  <div class="row"><span class="t">10:30</span><div><span class="a">Kimono rental, Higashiyama (¥4–6k pp, return by 17:30)<span class="bk">RESERVE</span></span></div></div>
+  <div class="row"><span class="t">11:30</span><div><span class="a">Kiyomizu-dera (UNESCO) → Sannenzaka/Ninenzaka lanes in colour</span><div class="m veg">Veg: yudofu set on the temple lanes, or Ain Soph Journey.</div></div><div class="meta-widget"><span>📍 ~35-45m from Kyoto Stn</span><span>⏱️ 6:00 - 18:00</span><span>⏳ 2-3h combined</span></div></div>
+  <div class="row"><span class="t">18:00</span><div><span class="a">Gion evening walking tour → Eikan-dō night maple illumination<span class="bk">~¥1,000</span></span></div><div class="meta-widget"><span>📍 30-40m from Kyoto Stn</span><span>⏱️ 17:30 - 21:00</span><span>⏳ 1-1.5h</span></div></div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">12</span><div><b>Thu 26 Nov — Arashiyama trifecta</b><small>KYOTO</small></div><span class="city">嵐山</span></div>
+  <div class="row"><span class="t">07:15</span><div><span class="a">Bamboo grove before the crowds (free, 30 min)</span></div><div class="meta-widget"><span>📍 15-20m from Kyoto Stn</span><span>⏱️ 24/7</span><span>⏳ 30-60m</span></div></div>
+  <div class="row"><span class="t">09:01</span><div><span class="a">Sagano Romantic Train, Saga-Torokko → Kameoka<span class="bk">BOOK 1 MO OUT ¥880</span></span><div class="m">25 min open-window maple gorge — left side seats.</div></div><div class="meta-widget"><span>📍 Next to Saga-Arashiyama Stn</span><span>⏱️ 9:00 - 17:00</span><span>⏳ ~25m ride</span></div></div>
+  <div class="row"><span class="t">10:30</span><div><span class="a">Hozugawa river boat back down (2h, ~¥4,500 pp, blankets aboard)<span class="bk">PRE-BOOK PEAK WEEK</span></span></div><div class="meta-widget"><span>📍 Near Kameoka Stn</span><span>⏱️ 10:00 - 14:30</span><span>⏳ ~2h ride</span></div></div>
+  <div class="row"><span class="t">14:00</span><div><span class="a">Tenryū-ji (UNESCO) + Okōchi Sansō garden (matcha incl.)</span></div><div class="meta-widget"><span>📍 Arashiyama (near Bamboo Grove)</span><span>⏱️ 8:30 - 17:00</span><span>⏳ 1-2h</span></div></div>
+  <div class="row"><span class="t">17:00</span><div><span class="a">Kinkaku-ji golden hour OR rest — decide on the day</span></div><div class="meta-widget"><span>📍 40-50m from Kyoto Stn</span><span>⏱️ 9:00 - 17:00</span><span>⏳ 45-60m</span></div></div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">13</span><div><b>Fri 27 Nov — Ine Bay ✦</b><small>KYOTO → OSAKA</small></div><span class="city">伊根</span></div>
+  <div class="row"><span class="t">09:00</span><div><span class="a">🚆 Hashidate express, Kyoto → Amanohashidate (~2h, ¥4,500)<span class="bk">RESERVE</span></span><div class="m">Later, calmer start than before — Amanohashidate's upside-down viewpoint is CUT (one photo, not worth the climb). Pass straight through to Ine.</div></div></div>
+  <div class="row"><span class="t">11:30</span><div><span class="a">🚌 Bus → Ine (~55 min): funaya boathouses + bay cruise ✦</span><div class="m">The stillest, quietest, most romantic stop of the trip. Wooden houses on the water, seagulls, near-silence. Take the slow boat, sit on the harbour, no agenda.</div></div><div class="meta-widget"><span>📍 ~1h bus from Amanohashidate</span><span>⏱️ Boats 9:00 - 16:00</span><span>⏳ 3-4h unhurried</span></div></div>
+  <div class="row"><span class="t">16:30</span><div><span class="a">Return → express to Kyoto → 🚆 30 min to Osaka, check in Namba</span><div class="m">Far lighter travel day now that Amanohashidate is gone — you arrive with energy left.</div></div></div>
+  <div class="row"><span class="t">21:00</span><div><span class="a">First Dotonbori neon — just walk it tonight</span></div></div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">14</span><div><b>Sat 28 Nov — Nara, your own pace</b><small>OSAKA</small></div><span class="city">奈良</span></div>
+  <div class="row"><span class="t">09:45</span><div><span class="a">Aoniyoshi luxury express, Ōsaka-Namba → Kintetsu-Nara<span class="bk">KINTETSU, 1 MO OUT, ~¥2,000 · ONLY FIXED THING TODAY</span></span><div class="m">35 min purple lounge train — luxury rail itch, cheaply scratched. Miss it? Regular Kintetsu trains every 20 min, day survives.</div></div></div>
+  <div class="row"><span class="t">10:30</span><div><span class="a">Deer park (buy senbei, bow back) → Tōdai-ji Great Buddha → Kasuga Taisha lantern paths → Nakatanidō mochi-pounding</span><div class="m">All one walkable loop, 3–4h unhurried. <span class="veg">Fresh yomogi mochi = veg and outrageous.</span></div></div><div class="meta-widget"><span>📍 35-45m from Osaka Namba</span><span>⏱️ 8:00 - 17:00 (Todai-ji)</span><span>⏳ 3-4h</span></div></div>
+  <div class="row"><span class="t">~15:00</span><div><span class="a">Decision point — pick ONE:<span class="opt">A</span> energy left → JR to Uji (~35 min): Byōdō-in + Nakamura Tokichi matcha café, then to Osaka. <span class="opt">B</span> tired → back to Osaka, nap, win the evening</span><div class="m">Uji is a bonus, not a box to tick.<br><b>Better "quiet ritual" alt:</b> skip Uji and book a <b>Kyoto tea ceremony</b> on Day 11 or 12 (~¥2,000–4,000 pp, 60–90 min — Camellia/Maikoya in Higashiyama, or Airbnb-hosted). Two real travellers rated it a trip highlight; less travel, higher quality, very romantic.</div></div></div>
+  <div class="row"><span class="t">Evening</span><div><span class="a">Osaka night: Shinsekai → Dotonbori dinner → Don Quijote souvenir sweep</span><div class="m veg">Veg: Paprika Shokudō (vegan), Matsuri Indian near Dotonbori.</div></div><div class="meta-widget"><span>📍 5-15m from Namba Stn</span><span>⏱️ Best in Evening</span><span>⏳ 3-4h</span></div></div>
+</div>
+
+<div class="day rv"><div class="dh"><span class="dn">15</span><div><b>Sun 29 Nov — Slow exit home</b><small>OSAKA → DELHI</small></div><span class="city">帰国</span></div>
+  <div class="row"><span class="t">09:00</span><div><span class="a">Last morning by flight time: Kuromon Market graze (fruit, matcha sweets) OR Osaka Castle park at opening OR sleep in + hotel breakfast</span><div class="m">Flight 15:00+ → Kuromon then castle park. Earlier flight → one only. Zero guilt either way.</div></div><div class="meta-widget"><span>📍 ~10m walk from Namba Stn</span><span>⏱️ Kuromon 9:00 - 18:00</span><span>⏳ 1-1.5h</span></div></div>
+  <div class="row"><span class="t">Hard stop</span><div><span class="a">🚆 Nankai Rapi:t Namba → KIX, aboard 3h30 before departure<span class="bk">THE ONLY DEADLINE</span></span><div class="m">38 min to KIX, ¥1,490, trains every ~30 min. Work backwards from your flight and write the train time here: ____</div></div></div>
+  <div class="row"><span class="t">✈</span><div><span class="a">KIX → DEL. Land tonight. Office Monday. Zero regrets.</span></div></div>
+</div>
+
+<h2>Quiet moments ✦</h2>
+<div class="moment rv">If a certain question wants asking, the best low-crowd windows are built in:
+<b>Mt Omuro crater rim at golden hour (Day 7)</b> · <b>the ryokan evening, private onsen (Day 7)</b> · <b>Ine Bay waterfront (Day 13)</b> · <b>Fuji sunrise from the glamping deck (Day 5)</b>. No flags planted in the itinerary — only you know.</div>
+
+<h2 id="stay">Hotels</h2>
+<div class="rv"><table>
+<tr><th>Nights</th><th>Base</th><th>Pick</th><th>₹/night·room</th></tr>
+<tr><td>15–17, 20</td><td>Tokyo ×4</td><td><b>Dormy Inn</b> (onsen + free night ramen). Asakusa/Ueno side &gt; Shinjuku for a calmer, romantic base.</td><td>8,000–9,500</td></tr>
+<tr><td>18–19</td><td>Fuji ×2 🎂</td><td>Glamping dome facing Fuji, Kawaguchiko (birthday + recovery). Two sunrises = weather insurance.</td><td>18,000–25,000</td></tr>
+<tr><td>21</td><td>Izu ×1 ✦</td><td>Onsen ryokan, veg kaiseki</td><td>35,000–45,000</td></tr>
+<tr><td>22–23</td><td>Nagoya ×2</td><td>Business hotel at Nagoya Stn — launchpad only (Ghibli + Hida), not a sightseeing base</td><td>6,000–7,500</td></tr>
+<tr><td>24–26</td><td>Kyoto ×3</td><td><b>Gion / Higashiyama</b> (walk to night illuminations + Kiyomizu &gt; Kyoto Stn). Book NOW — peak foliage.</td><td>10,000–14,000</td></tr>
+<tr><td>27–28</td><td>Osaka ×2</td><td>Namba business hotel</td><td>7,000–8,500</td></tr>
+</table><p class="hint">All on free-cancellation rates. Lock order: ryokan → glamping → Kyoto → rest.</p></div>
+
+<h2 id="budget">Budget · 2 people</h2>
+<div class="rv"><table>
+<tr><th>Item</th><th>₹ (2 pax)</th><th>Note</th></tr>
+<tr><td>Flights DEL→HND + KIX→DEL open-jaw</td><td>1,00,000–1,15,000</td><td>changeable fare class</td></tr>
+<tr><td>Hotels ×14 nights</td><td>1,50,000–1,70,000</td><td>incl. ryokan + glamping</td></tr>
+<tr><td>All trains &amp; buses (no JR Pass)</td><td>50,000–58,000</td><td>pass loses money on this route post-2023 hike</td></tr>
+<tr><td>Activities incl. Klook Hida tour</td><td>55,000–70,000</td><td>Ghibli, teamLab, Sky, sumo show, boats, kimono, tour (DisneySea cut — saves ~₹18–22k)</td></tr>
+<tr><td>Food, veg ¥4,500 pp/day</td><td>70,000–80,000</td><td>conbini breakfasts keep it honest</td></tr>
+<tr><td>Visa ×2 (VFS)</td><td>4,000</td><td>verify current fee</td></tr>
+<tr><td>Insurance w/ trip-cancellation</td><td>5,000–8,000</td><td>buy week of flight booking</td></tr>
+<tr><td>eSIM, forwarding, buffer</td><td>10,000</td><td></td></tr>
+<tr class="tt"><td>TOTAL</td><td><b>₹4.5–5.0L (≈₹2.3–2.5L pp)</b></td><td>vs ₹5.8L operator quote</td></tr>
+</table></div>
+<p class="hint" style="margin-top:10px"><b>💰 Where to save (target: shave ₹50k–90k for two, lose nothing that matters):</b></p>
+<div class="rv"><table>
+<tr><th>Lever</th><th>Save (2 pax)</th><th>How</th></tr>
+<tr><td>Flights</td><td>₹15k–40k</td><td>Non-changeable fare + separate cancel insurance; flexible dates (anchor to fireworks week); 1-stop carriers ~₹10–20k under direct.</td></tr>
+<tr><td>Izu ryokan (priciest night)</td><td>₹8k–20k</td><td>Mid-tier ryokan WITH private open-air onsen — 90% of the experience at lower cost. (Or keep it and trim elsewhere — this is the soul night.)</td></tr>
+<tr><td>Glamping (2 nights)</td><td>₹8k–16k</td><td>Cabin/lodge room facing Fuji vs a premium dome — same mountain, lower price.</td></tr>
+<tr><td>Hotels (Nagoya/Kyoto)</td><td>₹10k–20k</td><td>Nagoya = cheapest clean station hotel (just a bed). Kyoto Gion: book 3+ mo out on free-cancel to hold the low end.</td></tr>
+<tr><td>Food</td><td>₹15k–25k</td><td>Conbini breakfast (egg-salad sando!), cheap veg-curry/ramen lunch, splurge only on a few dinners. Book breakfast-included rooms. Free tap water.</td></tr>
+<tr><td>Optional activities</td><td>₹8k–14k</td><td>Skip capybara zoo (¥2.7k pp) + kimono if budget bites. Self-guided Fuji photo stops (Klook bus already cut).</td></tr>
+<tr><td>Connectivity + tax-free</td><td>₹4k–8k</td><td>Cheap eSIM (~₹1k) over pocket-wifi. Tax-free shopping: ¥5,000+ per store, show passport, skip 10% tax.</td></tr>
+<tr class="tt"><td>ALREADY SAVED</td><td><b>~₹28–32k</b></td><td>DisneySea + Klook Fuji photo-bus cut ✓</td></tr>
+</table></div>
+<p class="hint"><b>Don't cut to save:</b> the Izu ryokan soul-night, the 2nd Fuji night (birthday + weather insurance), the scenic trains, and the Gion location. Those are the trip's heart — trim cheaper days instead.</p>
+
+<h2 id="book">Booking timeline</h2>
+<div class="tl rv">
+<div class="it"><b class="mo">JUNE — NOW</b><p>Confirm leave (Nov 16–20, 23–27). Book flights (changeable fare). Buy cancellation-cover insurance the same week.</p></div>
+<div class="it"><b class="mo">JULY</b><p>All hotels, free-cancel: ryokan + glamping (2 Fuji nights) first, Kyoto Gion next. Book Sumo Restaurant show + Klook Hida day tour (free-cancel options).</p></div>
+<div class="it"><b class="mo">SEPT ~10</b><p><b>Ghibli Park</b> tickets the minute late-Nov sales open (Nov 23 = JP holiday, fastest sell-out). Gather visa docs.</p></div>
+<div class="it"><b class="mo">SEPT ~18 / OCT</b><p>teamLab Planets (book the 09:00 first slot, 2–3 mo out). Apply <b>Japan visa via VFS</b> early Oct (5–10 working days). DisneySea cut — no ticket needed.</p></div>
+<div class="it"><b class="mo">OCT 21–28 (1-month marks)</b><p>Saphir Odoriko (Eki-net, 10:00 JST), Aoniyoshi (Kintetsu), Sagano train, Hashidate express, Shibuya Sky sunset slot, kimono rental.</p></div>
+<div class="it"><b class="mo">NOV W2</b><p>Reconfirm veg kaiseki (7-day notice), Atami fireworks date, capybara-onsen dates, eSIM installed, forex loaded, Visit Japan Web filled, pack.</p></div>
+</div>
+<p class="hint">⚠ Release windows are as last known — verify each on the official sites below.</p>
+
+<h2 id="crowds">Beat the crowds — best arrival times</h2>
+<div class="rv"><p class="hint" style="margin-bottom:12px">The single biggest quality lever on this trip. Use the jet-lag early wakeups — every spot below is transformed by arriving as it opens (or before).</p>
+<div class="table-container"><table class="spots-table">
+<thead><tr><th>Spot</th><th>Be there by</th><th>Why / note</th></tr></thead>
+<tbody>
+<tr><td><b>teamLab Planets</b> (Day 2)</td><td>08:45 → 09:00 open</td><td>First slot only. Water + flower rooms near-empty ~30 min, then mobbed. Closing end-2026.</td></tr>
+<tr><td><b>Fushimi Inari</b> (Day 11)</td><td>06:30 (dawn)</td><td>Open 24/7. The ONLY way to walk the gates near-empty. Hike high — crowds thin past the halfway tea houses.</td></tr>
+<tr><td><b>Arashiyama Bamboo Grove</b> (Day 12)</td><td>07:00–07:15</td><td>By 9am it's shoulder-to-shoulder. 30 min at dawn is magic; later it's a queue.</td></tr>
+<tr><td><b>Chureito Pagoda</b> (Day 4/5)</td><td>sunrise or 08:30</td><td>398 steps + one viewpoint. Sunrise = clear Fuji + no tripod-wall. Do it on the clear morning.</td></tr>
+<tr><td><b>Kiyomizu-dera</b> (Day 11)</td><td>06:00 open</td><td>Opens early — Sannenzaka/Ninenzaka lanes empty + golden before ~08:30.</td></tr>
+<tr><td><b>Kinkaku-ji</b> (Day 12)</td><td>09:00 open or last hour</td><td>Single loop, packed midday. Open or late = calmer reflections.</td></tr>
+<tr><td><b>Meiji Jingū</b> (Day 3)</td><td>before 09:00</td><td>Forest paths quiet + misty early; tour groups arrive ~10.</td></tr>
+<tr><td><b>Nara deer / Tōdai-ji</b> (Day 14)</td><td>08:00–09:00</td><td>Deer calmer, Great Buddha hall quiet before school + tour crowds.</td></tr>
+<tr><td><b>Oishi Park / Fuji lake</b> (Day 4)</td><td>early AM</td><td>Best Fuji clarity is morning — haze + cloud build through the day. Shoot Fuji early, relax later.</td></tr>
+<tr><td><b>Ghibli Park</b> (Day 9)</td><td>at your timed slot</td><td>Entry is timed. Nov 23 = JP holiday; buy tickets the instant sales open ~2 mo prior.</td></tr>
+<tr><td><b>Shibuya Sky</b> (Day 3)</td><td>book sunset slot ~1 mo ahead</td><td>Sunset slots sell out fast. Book ~15:40–16:00 entry → daylight + Fuji + night skyline in one visit.</td></tr>
+</tbody>
+</table></div></div>
+
+<h2 id="links">Booking links</h2>
+<div class="cl rv" data-store="links">
+<label><input type="checkbox"><span>Klook Hida tour: <b>klook.com</b> → "Shirakawa-go Takayama day tour from Nagoya"</span></label>
+<label><input type="checkbox"><span>Sumo restaurant show + ring experience: search <b>klook.com</b> / <b>govoyagin.com</b> → "Tokyo sumo show / chanko" (confirm veg chanko)</span></label>
+<label><input type="checkbox"><span>teamLab Planets (book 09:00 first slot): <b>teamlab.art/e/planets/</b></span></label>
+<label><input type="checkbox"><span>Shibuya Sky: <b>shibuya-scramble-square.com/sky/</b></span></label>
+<label><input type="checkbox"><span>Ghibli Park: <b>ghibli-park.jp/en/ticket/</b></span></label>
+<label><input type="checkbox"><span>Saphir Odoriko: book <b>eki-net.com/en/jreast-train-reservation/</b> · info <b>jreast.co.jp/multi/en/saphir/</b></span></label>
+<label><input type="checkbox"><span>Aoniyoshi: <b>kintetsu.co.jp/foreign/english/aoniyoshi/</b></span></label>
+<label><input type="checkbox"><span>Sagano train: <b>sagano-kanko.co.jp/en/</b> · Hozugawa boat: <b>hozugawakudari.jp/en</b></span></label>
+<label><input type="checkbox"><span>Shinkansen app: <b>smart-ex.jp/en/</b> · Shinjuku–Fuji bus: <b>highway-buses.jp</b></span></label>
+<label><input type="checkbox"><span>Mt Omuro lift: <b>omuroyama.com</b> · Capybara onsen: <b>izushaboten.com</b></span></label>
+<label><input type="checkbox"><span>Atami fireworks 2026 dates: <b>ataminews.gr.jp</b></span></label>
+<label><input type="checkbox"><span>Glamping: <b>pica-resort.jp/fujiyama/</b> · Dormy Inn: <b>dormy-hotels.com/en/</b></span></label>
+<label><input type="checkbox"><span>Japan visa (India): <b>visa.vfsglobal.com/ind/en/jpn/</b> · arrival QR: <b>vjw-lp.digital.go.jp/en/</b></span></label>
+</div>
+
+<h2 id="visa">Visa checklist · 2× Indian, salaried</h2>
+<div class="cl rv" data-store="visa">
+<label><input type="checkbox"><span>Passports 6+ months valid, 2 blank pages (+ old passports)</span></label>
+<label><input type="checkbox"><span>Application forms + 45×45mm white-bg photos</span></label>
+<label><input type="checkbox"><span>Joint cover letter — dates, route, self-funded</span></label>
+<label><input type="checkbox"><span>Employer letters / leave sanction (JP Morgan, Oracle) + 3 mo salary slips</span></label>
+<label><input type="checkbox"><span>6 mo bank statements + 2 yr ITR / Form 16</span></label>
+<label><input type="checkbox"><span>Day-wise itinerary (this page), hotel + return-flight bookings</span></label>
+<label><input type="checkbox"><span>Submit at VFS Japan, early Oct → ~5–10 working days</span></label>
+</div>
+
+<h2 id="pack">Packing · late November</h2>
+<div class="cl rv" data-store="pack">
+<label><input type="checkbox"><span>Thermals ×2, fleece, <b>packable down jacket</b>, rain shell</span></label>
+<label><input type="checkbox"><span><b>TWO</b> pairs broken-in walking shoes (15–20k steps/day — rotating pairs saves your feet; one pair gets destroyed). Slip-on friendly for temples/ryokan.</span></label>
+<label><input type="checkbox"><span><b>Empty foldable carry-on suitcase packed inside your main bag</b> — you WILL overshop. Saves buying a 2nd suitcase in Japan.</span></label>
+<label><input type="checkbox"><span>Beanie, gloves, scarf (dawn Fushimi + Shirakawa-gō bite)</span></label>
+<label><input type="checkbox"><span>Daypack, power bank, plug adapter, eSIM pre-installed</span></label>
+<label><input type="checkbox"><span>Forex card + ¥25k cash (buses, shrines, small shops)</span></label>
+<label><input type="checkbox"><span>One nice outfit for the ryokan evening ✦</span></label>
+<label><input type="checkbox"><span>Insurance printout · passport copies · Klook vouchers offline</span></label>
+<label><input type="checkbox"><span>Detergent pods ×2–3 for mid-trip coin laundry (most hotels have machines; grab the early 6am slot — jet-lag wins it for you)</span></label>
+<label><input type="checkbox"><span>Rollable pants for teamLab water rooms · foldable duffel for souvenirs</span></label>
+<label><input type="checkbox"><span>Meds + prescriptions (check Japan banned-medicine list)</span></label>
+</div>
+<p class="hint">Checkboxes save on this phone automatically.</p>
+
+<h2 id="tips">Ground rules that save you</h2>
+<div class="cl rv" data-store="tips">
+<label><input type="checkbox"><span><b>Suica on phone wallet</b> = every train, bus, conbini. Top up as you go.</span></label>
+<label><input type="checkbox"><span><b>Yamato luggage forwarding</b> (~¥2,000/bag, hotel desk) Nagoya→Kyoto. Never haul suitcases through transfers.</span></label>
+<label><input type="checkbox"><span>Google Maps is gospel for trains — recheck every fixed-time leg the night before.</span></label>
+<label><input type="checkbox"><span>Veg phrase: “Niku, sakana, dashi nashi de onegaishimasu” (no meat, fish, or fish-stock). Dashi hides everywhere — ask.</span></label>
+<label><input type="checkbox"><span>Conbini (7-Eleven/Lawson) = breakfast, ATMs, sanity. The egg-salad sando is genuinely great + a ¥650 exhausted-night dinner.</span></label>
+<label><input type="checkbox"><span><b>Book hotels with breakfast included</b> — jet-lag wakes you at 5am; somewhere to go fixes the worst of it.</span></label>
+<label><input type="checkbox"><span><b>Use a taxi/Uber when feet are wrecked.</b> In-city rides are only ~$12–15 — cheaper than the forums warn, and worth it to protect a romantic evening.</span></label>
+<label><input type="checkbox"><span>Add Suica to your phone wallet BEFORE you fly. Generic Shinkansen seats rarely need pre-booking (kiosks are easy) — but KEEP the scenic trains reserved: Saphir, Aoniyoshi, Sagano, Hashidate.</span></label>
+<label><input type="checkbox"><span>Free-cancel everything; pay-at-property. Timed tickets are the only non-refundables — buy those last-responsibly.</span></label>
+<label><input type="checkbox"><span>Tired mid-trip? The pressure valves, in drop order: Day 8 capybara zoo → dawn Fushimi (go 7:30 instead) → Day 6 Tokyo afternoon. The 2nd Fuji day IS your built-in recovery — use it. YOLO ≠ collapse.</span></label>
 </div>
 
 
